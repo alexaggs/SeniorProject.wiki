@@ -1,0 +1,5 @@
+Welcome to the SeniorProject wiki!
+
+# Abstract
+
+For my senior project, I am making a home brewing application. This app will allow me to keep track of all my homebrews along with the specific numbers that resulted from each batch. When brewing beer, you want to keep precise measurements of everything because every decimal makes the difference in a good beer. I am doing this using a Java backend (Spring Boot Framework) and a React Front end and JPA for object relational mapping. Along with keeping track of the homebrews, I want to build out a recommendation tool that can give me recommendations based on my numbers through sentiment analysis and/or web scraping recipes online. If time, I would love to implement a rating system that lets others rate your beer as well. I chose this project because I wanted to work with technologies I've never used before(Spring Boot, React, JPA, Maven). I also want to heavily enforce good coding practices through using design patterns, enforcing separation of concerns, unit testing, and continuous integration(Jenkins).
